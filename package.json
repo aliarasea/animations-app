@@ -9,14 +9,22 @@
     "web": "expo start --web"
   },
   "dependencies": {
+    "@expo/metro-runtime": "^6.1.2",
+    "@lottiefiles/dotlottie-react": "^0.17.7",
     "expo": "~54.0.25",
     "expo-status-bar": "~3.0.8",
-    "react": "19.1.0",
-    "react-native": "0.81.5"
+    "lottie-react-native": "~7.3.1",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "react-native": "0.81.5",
+    "react-native-web": "^0.21.2"
   },
   "devDependencies": {
-    "@types/react": "~19.1.0",
-    "typescript": "~5.9.2"
+    "@biomejs/biome": "^2.3.6",
+    "@expo/metro-config": "^54.0.9",
+    "@types/react": "~19.1.10",
+    "@types/react-dom": "^19.1.7",
+    "typescript": "~5.9.3"
   },
   "private": true
 }
